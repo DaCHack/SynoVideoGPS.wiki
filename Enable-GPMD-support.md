@@ -12,7 +12,7 @@ You can use the precompiled binaries in the SynoVideoGPS Repository to add GPMD 
 3. The SynoVideoGPS script will automatically detect the binary and use it in case MP4 metadata information do not contain GPS data
 
 ## Manually compile gopro2json
-Sources: [Programster.org](https://blog.programster.org/extracting-gps-from-go-pro-hero-5), [faun.me](https://www.faun.me/2015/02/17/cross-compiling-golang-applications-for-synology-1513.html)
+Sources: [Programster.org](https://blog.programster.org/extracting-gps-from-go-pro-hero-5), [faun.me](https://www.faun.me/2015/02/17/cross-compiling-golang-applications-for-synology-1513.html), [Gopro-Utils](https://github.com/stilldavid/gopro-utils)
 
 If the `gopro2json.bin` binary for your architecture is not available for download you can compile it yourself using Go programming language. Ideally issue all commands from within a dedicated working directory.
 1. Install Go: `sudo apt-get install golang-go`
