@@ -27,6 +27,6 @@ If the `gopro2json.bin` binary for your architecture is not available for downlo
 Check supported ARM architectures [here](https://github.com/golang/go/wiki/GoArm)
 6. Check successful compilation
 * Copy the new binary (same name as your directory) to your Diskstation and rename it to `gopro2json.bin`
-* Run `ffmpeg -y -i GOPRxxxx.MP4 -codec copy -map 0:m:handler_name:"<TABULATOR>GoPro MET" -f rawvideo gps-data.bin` (enter a literal tabulator in bash using `Strg+V` and then `Tab`)to create a binary file containing the GPMD metadata of your video GOPRxxxx.MP4 only
+* Run `ffmpeg -y -i GOPRxxxx.MP4 -codec copy -map 0:m:handler_name:"<TABULATOR>GoPro MET" -f rawvideo gps-data.bin` (enter a literal tabulator in bash using `Strg+V` and then `Tab`) to create a binary file containing the GPMD metadata of your video GOPRxxxx.MP4 only
 * Run `./gopro2json.bin -i gps-data.bin -o gps-data.json`
 * The resulting `gps-data.json` can be opened in a browser to see the JSON structured metadata
